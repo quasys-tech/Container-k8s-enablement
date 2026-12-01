@@ -198,6 +198,11 @@ Burada container'lar risk durumuna göre renklenir — davranış sergileyenler 
 <img width="2090" height="1210" alt="image" src="https://github.com/user-attachments/assets/7e0b30a5-0e14-4ebe-8011-278817b50670" />
 <img width="2117" height="1206" alt="image" src="https://github.com/user-attachments/assets/1448400a-7f36-44c2-a129-061515971dec" />
 
+veya
+
+<img width="2105" height="887" alt="image" src="https://github.com/user-attachments/assets/49868909-1ad5-42b2-ad7d-dc400376fe0d" />
+
+
 
 <img width="1907" height="1040" alt="image" src="https://github.com/user-attachments/assets/8fd8ba26-16d5-4f81-b41b-1790da94dcff" />
 
