@@ -100,6 +100,9 @@ olarak seçilir.
 
 <img width="1477" height="810" alt="image" src="https://github.com/user-attachments/assets/e4f17a4c-2b92-48cb-ab42-07af1e5a21d1" />
 
+Eğer tüm cluster görünüyorsa namespace seçilebilir   
+<img width="2105" height="887" alt="image" src="https://github.com/user-attachments/assets/76a3ff33-b70f-44e7-8f34-165b38f006de" />
+
 ---
 
 ## 3.2 Radar'da Container Gruplaması
